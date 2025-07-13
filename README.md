@@ -2,7 +2,7 @@
 
 I dont have any alternative accounts. Rarely online. 
 
-    Discord: Velically
+    Discord: reqax6
     Mail: Velicallypublic@gmail.com
     Twitter: Velically
 
